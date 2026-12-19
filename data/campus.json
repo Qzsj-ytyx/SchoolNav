@@ -1,0 +1,638 @@
+{
+  "nodes": [
+    {
+      "id": "1",
+      "name": "西北门",
+      "category": "校门",
+      "intro": "唐岛湾校区西北侧校门，紧邻长江西路",
+      "x": 155,
+      "y": 34
+    },
+    {
+      "id": "2",
+      "name": "北门",
+      "category": "校门",
+      "intro": "唐岛湾校区北侧主校门",
+      "x": 455,
+      "y": 34
+    },
+    {
+      "id": "3",
+      "name": "南门",
+      "category": "校门",
+      "intro": "唐岛湾校区南侧主校门，通往滨海大道",
+      "x": 324,
+      "y": 504
+    },
+    {
+      "id": "4",
+      "name": "校医院",
+      "category": "医疗服务",
+      "intro": "校医院，提供基本医疗服务",
+      "x": 48,
+      "y": 186
+    },
+    {
+      "id": "5",
+      "name": "体育馆",
+      "category": "体育",
+      "intro": "体育馆，室内运动场地",
+      "x": 108,
+      "y": 92
+    },
+    {
+      "id": "6",
+      "name": "荟萃苑",
+      "category": "食堂",
+      "intro": "荟萃苑食堂，第二餐厅",
+      "x": 166,
+      "y": 296
+    },
+    {
+      "id": "7",
+      "name": "荟萃广场",
+      "category": "广场",
+      "intro": "荟萃广场，校园中心休闲区域",
+      "x": 166,
+      "y": 235
+    },
+    {
+      "id": "8",
+      "name": "玉兰苑",
+      "category": "食堂",
+      "intro": "玉兰苑食堂，第一餐厅",
+      "x": 215,
+      "y": 177
+    },
+    {
+      "id": "9",
+      "name": "大学生活动中心",
+      "category": "活动中心",
+      "intro": "大学生活动中心，社团活动与文艺演出",
+      "x": 245,
+      "y": 177
+    },
+    {
+      "id": "10",
+      "name": "图书馆",
+      "category": "图书",
+      "intro": "图书馆，馆藏丰富",
+      "x": 288,
+      "y": 219
+    },
+    {
+      "id": "11",
+      "name": "行政楼",
+      "category": "办公",
+      "intro": "行政楼，学校行政办公",
+      "x": 312,
+      "y": 205
+    },
+    {
+      "id": "12",
+      "name": "多媒体中心",
+      "category": "教学",
+      "intro": "多媒体中心，大型会议与学术报告",
+      "x": 339,
+      "y": 205
+    },
+    {
+      "id": "13",
+      "name": "基础实验楼",
+      "category": "教学",
+      "intro": "基础实验楼，基础课程实验教学",
+      "x": 324,
+      "y": 174
+    },
+    {
+      "id": "14",
+      "name": "求索园",
+      "category": "绿地",
+      "intro": "求索园，学生学习交流空间",
+      "x": 451,
+      "y": 268
+    },
+    {
+      "id": "15",
+      "name": "新图书馆",
+      "category": "图书",
+      "intro": "新图书馆，现代化学习场所",
+      "x": 552,
+      "y": 291
+    },
+    {
+      "id": "16",
+      "name": "南堂",
+      "category": "教学",
+      "intro": "南堂，教学楼",
+      "x": 485,
+      "y": 191
+    },
+    {
+      "id": "17",
+      "name": "西廊",
+      "category": "教学",
+      "intro": "西廊，教学区连廊",
+      "x": 429,
+      "y": 123
+    },
+    {
+      "id": "18",
+      "name": "东廊",
+      "category": "教学",
+      "intro": "东廊，教学区连廊",
+      "x": 496,
+      "y": 123
+    },
+    {
+      "id": "19",
+      "name": "运动场区",
+      "category": "体育",
+      "intro": "运动场区，室外田径场地",
+      "x": 335,
+      "y": 76
+    },
+    {
+      "id": "20",
+      "name": "小黄山",
+      "category": "景点",
+      "intro": "小黄山，校园内自然景观",
+      "x": 612,
+      "y": 235
+    },
+    {
+      "id": "21",
+      "name": "创造太阳",
+      "category": "地标",
+      "intro": "创造太阳雕塑，校园标志性景观",
+      "x": 320,
+      "y": 399
+    },
+    {
+      "id": "22",
+      "name": "南教楼",
+      "category": "教学",
+      "intro": "南教楼，教学楼",
+      "x": 376,
+      "y": 347
+    },
+    {
+      "id": "23",
+      "name": "文理楼",
+      "category": "教学",
+      "intro": "文理楼，文科与理科教学",
+      "x": 376,
+      "y": 445
+    },
+    {
+      "id": "24",
+      "name": "综合实验楼",
+      "category": "教学",
+      "intro": "综合实验楼，综合类实验教学",
+      "x": 196,
+      "y": 417
+    },
+    {
+      "id": "25",
+      "name": "逸夫礼堂",
+      "category": "礼堂",
+      "intro": "逸夫礼堂，大型文艺与学术活动",
+      "x": 269,
+      "y": 480
+    },
+    {
+      "id": "26",
+      "name": "工科楼",
+      "category": "教学",
+      "intro": "工科楼，工科教学与实验",
+      "x": 146,
+      "y": 480
+    },
+    {
+      "id": "27",
+      "name": "唐岛湾",
+      "category": "食堂",
+      "intro": "唐岛湾，海滨休闲景观",
+      "x": 444,
+      "y": 384
+    },
+    {
+      "id": "28",
+      "name": "沙滩排球场",
+      "category": "体育",
+      "intro": "沙滩排球场，室外运动场地",
+      "x": 48,
+      "y": 291
+    },
+    {
+      "id": "29",
+      "name": "体育场",
+      "category": "体育",
+      "intro": "体育场，大型集会与运动",
+      "x": 241,
+      "y": 95
+    },
+    {
+      "id": "32",
+      "name": "研究生公寓区",
+      "category": "宿舍区",
+      "intro": "研究生公寓区，研究生宿舍",
+      "x": 508,
+      "y": 399
+    },
+    {
+      "id": "33",
+      "name": "1-9号公寓区",
+      "category": "宿舍区",
+      "intro": "1-9号公寓区，本科生宿舍",
+      "x": 226,
+      "y": 247
+    },
+    {
+      "id": "34",
+      "name": "16-17号公寓区",
+      "category": "宿舍区",
+      "intro": "16-17号公寓区，本科生宿舍",
+      "x": 102,
+      "y": 349
+    },
+    {
+      "id": "35",
+      "name": "18-19号公寓区",
+      "category": "宿舍区",
+      "intro": "18-19号公寓区，本科生宿舍",
+      "x": 230,
+      "y": 349
+    },
+    {
+      "id": "36",
+      "name": "10-15号公寓区",
+      "category": "宿舍区",
+      "intro": "10-15号公寓区，本科生宿舍",
+      "x": 112,
+      "y": 230
+    }
+  ],
+  "edges": [
+    {
+      "u": "1",
+      "v": "5",
+      "distance": 75,
+      "walkable": true
+    },
+    {
+      "u": "1",
+      "v": "29",
+      "distance": 105,
+      "walkable": true
+    },
+    {
+      "u": "2",
+      "v": "17",
+      "distance": 93,
+      "walkable": true
+    },
+    {
+      "u": "2",
+      "v": "18",
+      "distance": 98,
+      "walkable": true
+    },
+    {
+      "u": "3",
+      "v": "21",
+      "distance": 105,
+      "walkable": true
+    },
+    {
+      "u": "3",
+      "v": "23",
+      "distance": 79,
+      "walkable": true
+    },
+    {
+      "u": "3",
+      "v": "25",
+      "distance": 60,
+      "walkable": true
+    },
+    {
+      "u": "4",
+      "v": "5",
+      "distance": 112,
+      "walkable": true
+    },
+    {
+      "u": "4",
+      "v": "28",
+      "distance": 105,
+      "walkable": true
+    },
+    {
+      "u": "4",
+      "v": "36",
+      "distance": 78,
+      "walkable": true
+    },
+    {
+      "u": "6",
+      "v": "7",
+      "distance": 61,
+      "walkable": true
+    },
+    {
+      "u": "6",
+      "v": "33",
+      "distance": 77,
+      "walkable": true
+    },
+    {
+      "u": "6",
+      "v": "34",
+      "distance": 83,
+      "walkable": true
+    },
+    {
+      "u": "6",
+      "v": "35",
+      "distance": 83,
+      "walkable": true
+    },
+    {
+      "u": "6",
+      "v": "36",
+      "distance": 85,
+      "walkable": true
+    },
+    {
+      "u": "7",
+      "v": "8",
+      "distance": 76,
+      "walkable": true
+    },
+    {
+      "u": "7",
+      "v": "33",
+      "distance": 61,
+      "walkable": true
+    },
+    {
+      "u": "7",
+      "v": "36",
+      "distance": 54,
+      "walkable": true
+    },
+    {
+      "u": "8",
+      "v": "9",
+      "distance": 30,
+      "walkable": true
+    },
+    {
+      "u": "8",
+      "v": "29",
+      "distance": 86,
+      "walkable": true
+    },
+    {
+      "u": "8",
+      "v": "33",
+      "distance": 71,
+      "walkable": true
+    },
+    {
+      "u": "9",
+      "v": "10",
+      "distance": 60,
+      "walkable": true
+    },
+    {
+      "u": "9",
+      "v": "13",
+      "distance": 79,
+      "walkable": true
+    },
+    {
+      "u": "9",
+      "v": "29",
+      "distance": 82,
+      "walkable": true
+    },
+    {
+      "u": "9",
+      "v": "33",
+      "distance": 73,
+      "walkable": true
+    },
+    {
+      "u": "10",
+      "v": "11",
+      "distance": 28,
+      "walkable": true
+    },
+    {
+      "u": "10",
+      "v": "12",
+      "distance": 53,
+      "walkable": true
+    },
+    {
+      "u": "10",
+      "v": "13",
+      "distance": 58,
+      "walkable": true
+    },
+    {
+      "u": "10",
+      "v": "33",
+      "distance": 68,
+      "walkable": true
+    },
+    {
+      "u": "11",
+      "v": "12",
+      "distance": 27,
+      "walkable": true
+    },
+    {
+      "u": "11",
+      "v": "13",
+      "distance": 33,
+      "walkable": true
+    },
+    {
+      "u": "12",
+      "v": "13",
+      "distance": 34,
+      "walkable": true
+    },
+    {
+      "u": "13",
+      "v": "19",
+      "distance": 99,
+      "walkable": true
+    },
+    {
+      "u": "13",
+      "v": "29",
+      "distance": 115,
+      "walkable": true
+    },
+    {
+      "u": "14",
+      "v": "15",
+      "distance": 104,
+      "walkable": true
+    },
+    {
+      "u": "14",
+      "v": "16",
+      "distance": 84,
+      "walkable": true
+    },
+    {
+      "u": "14",
+      "v": "22",
+      "distance": 109,
+      "walkable": true
+    },
+    {
+      "u": "15",
+      "v": "20",
+      "distance": 82,
+      "walkable": true
+    },
+    {
+      "u": "15",
+      "v": "32",
+      "distance": 117,
+      "walkable": true
+    },
+    {
+      "u": "16",
+      "v": "17",
+      "distance": 88,
+      "walkable": true
+    },
+    {
+      "u": "16",
+      "v": "18",
+      "distance": 69,
+      "walkable": true
+    },
+    {
+      "u": "16",
+      "v": "20",
+      "distance": 134,
+      "walkable": true
+    },
+    {
+      "u": "17",
+      "v": "18",
+      "distance": 67,
+      "walkable": true
+    },
+    {
+      "u": "17",
+      "v": "19",
+      "distance": 105,
+      "walkable": true
+    },
+    {
+      "u": "19",
+      "v": "29",
+      "distance": 96,
+      "walkable": true
+    },
+    {
+      "u": "21",
+      "v": "22",
+      "distance": 76,
+      "walkable": true
+    },
+    {
+      "u": "21",
+      "v": "23",
+      "distance": 72,
+      "walkable": true
+    },
+    {
+      "u": "21",
+      "v": "25",
+      "distance": 96,
+      "walkable": true
+    },
+    {
+      "u": "21",
+      "v": "35",
+      "distance": 103,
+      "walkable": true
+    },
+    {
+      "u": "22",
+      "v": "23",
+      "distance": 98,
+      "walkable": true
+    },
+    {
+      "u": "22",
+      "v": "27",
+      "distance": 77,
+      "walkable": true
+    },
+    {
+      "u": "23",
+      "v": "27",
+      "distance": 91,
+      "walkable": true
+    },
+    {
+      "u": "24",
+      "v": "25",
+      "distance": 96,
+      "walkable": true
+    },
+    {
+      "u": "24",
+      "v": "26",
+      "distance": 80,
+      "walkable": true
+    },
+    {
+      "u": "24",
+      "v": "35",
+      "distance": 76,
+      "walkable": true
+    },
+    {
+      "u": "25",
+      "v": "26",
+      "distance": 123,
+      "walkable": true
+    },
+    {
+      "u": "27",
+      "v": "32",
+      "distance": 66,
+      "walkable": true
+    },
+    {
+      "u": "28",
+      "v": "34",
+      "distance": 79,
+      "walkable": true
+    },
+    {
+      "u": "28",
+      "v": "36",
+      "distance": 88,
+      "walkable": true
+    },
+    {
+      "u": "33",
+      "v": "35",
+      "distance": 102,
+      "walkable": true
+    }
+  ]
+}

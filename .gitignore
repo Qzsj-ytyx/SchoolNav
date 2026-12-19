@@ -1,0 +1,26 @@
+# Qt / qmake build artifacts
+build/
+debug/
+release/
+.obj/
+.moc/
+.qtcreator/
+Makefile
+Makefile.Debug
+Makefile.Release
+.qmake.stash
+*.o
+*.obj
+*.exe
+*.dll
+*.log
+*.pdb
+*.ilk
+
+# Runtime output
+input.txt
+out.txt
+run.txt
+result*.txt
+test_output.txt
+debug.log
