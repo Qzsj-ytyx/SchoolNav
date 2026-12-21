@@ -278,361 +278,481 @@
       "u": "1",
       "v": "5",
       "distance": 75,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 62.5,
+      "bike_allowed": false
     },
     {
       "u": "1",
       "v": "29",
       "distance": 105,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 87.5,
+      "bike_allowed": true
     },
     {
       "u": "2",
       "v": "17",
       "distance": 93,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 77.5,
+      "bike_allowed": false
     },
     {
       "u": "2",
       "v": "18",
       "distance": 98,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 81.7,
+      "bike_allowed": false
     },
     {
       "u": "3",
       "v": "21",
       "distance": 105,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 87.5,
+      "bike_allowed": false
     },
     {
       "u": "3",
       "v": "23",
       "distance": 79,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 65.8,
+      "bike_allowed": false
     },
     {
       "u": "3",
       "v": "25",
       "distance": 60,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 50.0,
+      "bike_allowed": false
     },
     {
       "u": "4",
       "v": "5",
       "distance": 112,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 93.3,
+      "bike_allowed": true
     },
     {
       "u": "4",
       "v": "28",
       "distance": 105,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 87.5,
+      "bike_allowed": false
     },
     {
       "u": "4",
       "v": "36",
       "distance": 78,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 65.0,
+      "bike_allowed": true
     },
     {
       "u": "6",
       "v": "7",
       "distance": 61,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 50.8,
+      "bike_allowed": false
     },
     {
       "u": "6",
       "v": "33",
       "distance": 77,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 64.2,
+      "bike_allowed": true
     },
     {
       "u": "6",
       "v": "34",
       "distance": 83,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 69.2,
+      "bike_allowed": true
     },
     {
       "u": "6",
       "v": "35",
       "distance": 83,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 69.2,
+      "bike_allowed": true
     },
     {
       "u": "6",
       "v": "36",
       "distance": 85,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 70.8,
+      "bike_allowed": true
     },
     {
       "u": "7",
       "v": "8",
       "distance": 76,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 63.3,
+      "bike_allowed": false
     },
     {
       "u": "7",
       "v": "33",
       "distance": 61,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 50.8,
+      "bike_allowed": false
     },
     {
       "u": "7",
       "v": "36",
       "distance": 54,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 45.0,
+      "bike_allowed": false
     },
     {
       "u": "8",
       "v": "9",
       "distance": 30,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 25.0,
+      "bike_allowed": false
     },
     {
       "u": "8",
       "v": "29",
       "distance": 86,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 71.7,
+      "bike_allowed": true
     },
     {
       "u": "8",
       "v": "33",
       "distance": 71,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 59.2,
+      "bike_allowed": true
     },
     {
       "u": "9",
       "v": "10",
       "distance": 60,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 50.0,
+      "bike_allowed": false
     },
     {
       "u": "9",
       "v": "13",
       "distance": 79,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 65.8,
+      "bike_allowed": true
     },
     {
       "u": "9",
       "v": "29",
       "distance": 82,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 68.3,
+      "bike_allowed": false
     },
     {
       "u": "9",
       "v": "33",
       "distance": 73,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 60.8,
+      "bike_allowed": true
     },
     {
       "u": "10",
       "v": "11",
       "distance": 28,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 23.3,
+      "bike_allowed": true
     },
     {
       "u": "10",
       "v": "12",
       "distance": 53,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 44.2,
+      "bike_allowed": true
     },
     {
       "u": "10",
       "v": "13",
       "distance": 58,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 48.3,
+      "bike_allowed": true
     },
     {
       "u": "10",
       "v": "33",
       "distance": 68,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 56.7,
+      "bike_allowed": true
     },
     {
       "u": "11",
       "v": "12",
       "distance": 27,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 22.5,
+      "bike_allowed": true
     },
     {
       "u": "11",
       "v": "13",
       "distance": 33,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 27.5,
+      "bike_allowed": true
     },
     {
       "u": "12",
       "v": "13",
       "distance": 34,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 28.3,
+      "bike_allowed": true
     },
     {
       "u": "13",
       "v": "19",
       "distance": 99,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 82.5,
+      "bike_allowed": true
     },
     {
       "u": "13",
       "v": "29",
       "distance": 115,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 95.8,
+      "bike_allowed": true
     },
     {
       "u": "14",
       "v": "15",
       "distance": 104,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 86.7,
+      "bike_allowed": false
     },
     {
       "u": "14",
       "v": "16",
       "distance": 84,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 70.0,
+      "bike_allowed": false
     },
     {
       "u": "14",
       "v": "22",
       "distance": 109,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 90.8,
+      "bike_allowed": false
     },
     {
       "u": "15",
       "v": "20",
       "distance": 82,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 68.3,
+      "bike_allowed": false
     },
     {
       "u": "15",
       "v": "32",
       "distance": 117,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 97.5,
+      "bike_allowed": true
     },
     {
       "u": "16",
       "v": "17",
       "distance": 88,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 73.3,
+      "bike_allowed": true
     },
     {
       "u": "16",
       "v": "18",
       "distance": 69,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 57.5,
+      "bike_allowed": true
     },
     {
       "u": "16",
       "v": "20",
       "distance": 134,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 111.7,
+      "bike_allowed": false
     },
     {
       "u": "17",
       "v": "18",
       "distance": 67,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 55.8,
+      "bike_allowed": true
     },
     {
       "u": "17",
       "v": "19",
       "distance": 105,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 87.5,
+      "bike_allowed": true
     },
     {
       "u": "19",
       "v": "29",
       "distance": 96,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 80.0,
+      "bike_allowed": false
     },
     {
       "u": "21",
       "v": "22",
       "distance": 76,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 63.3,
+      "bike_allowed": true
     },
     {
       "u": "21",
       "v": "23",
       "distance": 72,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 60.0,
+      "bike_allowed": true
     },
     {
       "u": "21",
       "v": "25",
       "distance": 96,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 80.0,
+      "bike_allowed": true
     },
     {
       "u": "21",
       "v": "35",
       "distance": 103,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 85.8,
+      "bike_allowed": true
     },
     {
       "u": "22",
       "v": "23",
       "distance": 98,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 81.7,
+      "bike_allowed": true
     },
     {
       "u": "22",
       "v": "27",
       "distance": 77,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 64.2,
+      "bike_allowed": false
     },
     {
       "u": "23",
       "v": "27",
       "distance": 91,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 75.8,
+      "bike_allowed": false
     },
     {
       "u": "24",
       "v": "25",
       "distance": 96,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 80.0,
+      "bike_allowed": true
     },
     {
       "u": "24",
       "v": "26",
       "distance": 80,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 66.7,
+      "bike_allowed": true
     },
     {
       "u": "24",
       "v": "35",
       "distance": 76,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 63.3,
+      "bike_allowed": true
     },
     {
       "u": "25",
       "v": "26",
       "distance": 123,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 102.5,
+      "bike_allowed": true
     },
     {
       "u": "27",
       "v": "32",
       "distance": 66,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 55.0,
+      "bike_allowed": false
     },
     {
       "u": "28",
       "v": "34",
       "distance": 79,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 65.8,
+      "bike_allowed": false
     },
     {
       "u": "28",
       "v": "36",
       "distance": 88,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 73.3,
+      "bike_allowed": false
     },
     {
       "u": "33",
       "v": "35",
       "distance": 102,
-      "walkable": true
+      "walkable": true,
+      "walk_time": 85.0,
+      "bike_allowed": true
     }
   ]
 }
