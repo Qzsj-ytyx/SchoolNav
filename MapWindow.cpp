@@ -446,7 +446,7 @@ QPointF MapWindow::nodeToScreen(int x, int y) const
 static QColor categoryColor(const QString &cat)
 {
 /**
- * 类别配色映射：按中文关键词匹配 12 类地点，返回高饱和色供图例交互高亮使用。
+ * 类别配色映射：按中文关键词匹配 13 类地点，返回高饱和色供图例交互高亮使用。
  * 按顺序短路匹配，时间复杂度 O(规则数)；该配色仅用于筛选反馈，与浅色地块色系分离。
  */
     if (cat.contains("门"))     return QColor(220, 50, 50);
@@ -544,11 +544,11 @@ static RegionBox regionBox(const std::string &id)
         {"28", {10, 32, ShapeKind::Rect,       C_YEL_F, C_YEL_S, 0}},
         {"29", {14, 40, ShapeKind::Rect,       C_YEL_F, C_YEL_S, 0}},
         // 公寓区：白色带横格的楼栋块
-        {"32", {18, 28, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 3}},
-        {"33", {18, 34, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 6}},
-        {"34", {18, 22, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 2}},
-        {"35", {18, 22, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 2}},
-        {"36", {18, 36, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 6}}
+        {"30", {18, 28, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 3}},
+        {"31", {18, 34, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 6}},
+        {"32", {18, 22, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 2}},
+        {"33", {18, 22, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 2}},
+        {"34", {18, 36, ShapeKind::Dorm,       C_DRM_F, C_DRM_S, 6}}
     };
     QString q = QString::fromStdString(id);
     if (table.contains(q)) return table.value(q);
@@ -652,7 +652,7 @@ static void drawRegionShape(QPainter &p, const QRectF &r, const RegionBox &rb, d
 {
     static const QSet<QString> dense = {
         "9", "11", "12", "13", "14", "15", "17", "18",
-        "21", "22", "24", "25", "26", "32"
+        "21", "22", "24", "25", "26", "30"
     };
     return dense.contains(QString::fromStdString(id));
 }
@@ -665,12 +665,13 @@ static bool matchesCategoryFilter(const QString &filter, const Node &n)
 {
 /**
  * 图例筛选谓词：filter 为空表示全显示；否则把图例类别名映射到 campus.json 的 category 关键词。
- * 例如「教学楼」对应 category 含「教学」，「景点」覆盖景点/地标/绿地；O(|category|)。
+ * 例如「教学楼」对应 category 含「教学」，「景点」覆盖景点/地标/绿地，「办公」对应行政楼；O(|category|)。
  */
     if (filter.isEmpty()) return true;
     QString cat = QString::fromStdString(n.category);
     if (filter == "校门" && cat.contains("门")) return true;
     if (filter == "教学楼" && cat.contains("教学")) return true;
+    if (filter == "办公" && cat.contains("办公")) return true;
     if (filter == "食堂" && cat.contains("食堂")) return true;
     if (filter == "宿舍" && cat.contains("宿舍")) return true;
     if (filter == "实验" && cat.contains("实验")) return true;
@@ -1014,11 +1015,11 @@ void MapWindow::paintEvent(QPaintEvent *)
     p.setFont(legendFont);
 
 /**
- * 左上角图例尺寸：148×196（折叠时仅 24 高），在完整显示全部内容的前提下尽量紧凑，
+ * 左上角图例尺寸：148×210（折叠时仅 24 高），在完整显示全部 13 项内容的前提下尽量紧凑，
  * 减少对左上角体育馆、校医院与西北门区域的遮挡；字号 8，分类两列排布。
  */
     int boxW = 148;
-    int boxH = m_legendCollapsed ? 24 : 196;
+    int boxH = m_legendCollapsed ? 24 : 210;
     int lx = 8;
     int ly = 8;
 
@@ -1032,7 +1033,7 @@ void MapWindow::paintEvent(QPaintEvent *)
 
     p.setPen(QColor(26, 58, 110));
     p.setFont(QFont("Microsoft YaHei", 8, QFont::Bold));
-// 左上角图例：标题可点击折叠，下方 6 条线型说明与 12 个可点击分类色块；
+// 左上角图例：标题可点击折叠，下方 6 条线型说明与 13 个可点击分类色块；
 // 分类项边框高亮表示当前仅显示该类别，再次点击取消筛选。
     QString titleText = m_legendCollapsed ? QString::fromUtf8("▶ 图例") : QString::fromUtf8("▼ 图例");
     p.drawText(lx + 8, ly + 13, titleText);
@@ -1118,6 +1119,9 @@ void MapWindow::paintEvent(QPaintEvent *)
     cy += rowH;
     clickableDot(10, cy,       QColor(80, 190, 130),   QString::fromUtf8("景点"));
     clickableDot(col2, cy,      QColor(200, 160, 100),  QString::fromUtf8("广场"));
+// 办公：行政楼（灰紫，与 categoryColor("办公") 同色），补上图例缺失的第 13 类。
+    cy += rowH;
+    clickableDot(10, cy,       QColor(160, 160, 200),  QString::fromUtf8("办公"));
 
     if (!m_filterCategory.isEmpty())
     {

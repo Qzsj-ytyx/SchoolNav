@@ -99,7 +99,7 @@
     {
       "id": "13",
       "name": "基础实验楼",
-      "category": "教学",
+      "category": "实验",
       "intro": "基础实验楼，基础课程实验教学",
       "x": 324,
       "y": 174
@@ -187,7 +187,7 @@
     {
       "id": "24",
       "name": "综合实验楼",
-      "category": "教学",
+      "category": "实验",
       "intro": "综合实验楼，综合类实验教学",
       "x": 196,
       "y": 417
@@ -233,7 +233,7 @@
       "y": 95
     },
     {
-      "id": "32",
+      "id": "30",
       "name": "研究生公寓区",
       "category": "宿舍区",
       "intro": "研究生公寓区，研究生宿舍",
@@ -241,7 +241,7 @@
       "y": 399
     },
     {
-      "id": "33",
+      "id": "31",
       "name": "1-9号公寓区",
       "category": "宿舍区",
       "intro": "1-9号公寓区，本科生宿舍",
@@ -249,7 +249,7 @@
       "y": 247
     },
     {
-      "id": "34",
+      "id": "32",
       "name": "16-17号公寓区",
       "category": "宿舍区",
       "intro": "16-17号公寓区，本科生宿舍",
@@ -257,7 +257,7 @@
       "y": 349
     },
     {
-      "id": "35",
+      "id": "33",
       "name": "18-19号公寓区",
       "category": "宿舍区",
       "intro": "18-19号公寓区，本科生宿舍",
@@ -265,7 +265,7 @@
       "y": 349
     },
     {
-      "id": "36",
+      "id": "34",
       "name": "10-15号公寓区",
       "category": "宿舍区",
       "intro": "10-15号公寓区，本科生宿舍",
@@ -348,7 +348,7 @@
     },
     {
       "u": "4",
-      "v": "36",
+      "v": "34",
       "distance": 78,
       "walkable": true,
       "walk_time": 65.0,
@@ -364,7 +364,7 @@
     },
     {
       "u": "6",
-      "v": "33",
+      "v": "31",
       "distance": 77,
       "walkable": true,
       "walk_time": 64.2,
@@ -372,23 +372,23 @@
     },
     {
       "u": "6",
+      "v": "32",
+      "distance": 83,
+      "walkable": true,
+      "walk_time": 69.2,
+      "bike_allowed": true
+    },
+    {
+      "u": "6",
+      "v": "33",
+      "distance": 83,
+      "walkable": true,
+      "walk_time": 69.2,
+      "bike_allowed": true
+    },
+    {
+      "u": "6",
       "v": "34",
-      "distance": 83,
-      "walkable": true,
-      "walk_time": 69.2,
-      "bike_allowed": true
-    },
-    {
-      "u": "6",
-      "v": "35",
-      "distance": 83,
-      "walkable": true,
-      "walk_time": 69.2,
-      "bike_allowed": true
-    },
-    {
-      "u": "6",
-      "v": "36",
       "distance": 85,
       "walkable": true,
       "walk_time": 70.8,
@@ -404,7 +404,7 @@
     },
     {
       "u": "7",
-      "v": "33",
+      "v": "31",
       "distance": 61,
       "walkable": true,
       "walk_time": 50.8,
@@ -412,7 +412,7 @@
     },
     {
       "u": "7",
-      "v": "36",
+      "v": "34",
       "distance": 54,
       "walkable": true,
       "walk_time": 45.0,
@@ -436,7 +436,7 @@
     },
     {
       "u": "8",
-      "v": "33",
+      "v": "31",
       "distance": 71,
       "walkable": true,
       "walk_time": 59.2,
@@ -468,7 +468,7 @@
     },
     {
       "u": "9",
-      "v": "33",
+      "v": "31",
       "distance": 73,
       "walkable": true,
       "walk_time": 60.8,
@@ -500,7 +500,7 @@
     },
     {
       "u": "10",
-      "v": "33",
+      "v": "31",
       "distance": 68,
       "walkable": true,
       "walk_time": 56.7,
@@ -580,7 +580,7 @@
     },
     {
       "u": "15",
-      "v": "32",
+      "v": "30",
       "distance": 117,
       "walkable": true,
       "walk_time": 97.5,
@@ -660,7 +660,7 @@
     },
     {
       "u": "21",
-      "v": "35",
+      "v": "33",
       "distance": 103,
       "walkable": true,
       "walk_time": 85.8,
@@ -708,7 +708,7 @@
     },
     {
       "u": "24",
-      "v": "35",
+      "v": "33",
       "distance": 76,
       "walkable": true,
       "walk_time": 63.3,
@@ -724,7 +724,7 @@
     },
     {
       "u": "27",
-      "v": "32",
+      "v": "30",
       "distance": 66,
       "walkable": true,
       "walk_time": 55.0,
@@ -732,7 +732,7 @@
     },
     {
       "u": "28",
-      "v": "34",
+      "v": "32",
       "distance": 79,
       "walkable": true,
       "walk_time": 65.8,
@@ -740,15 +740,15 @@
     },
     {
       "u": "28",
-      "v": "36",
+      "v": "34",
       "distance": 88,
       "walkable": true,
       "walk_time": 73.3,
       "bike_allowed": false
     },
     {
-      "u": "33",
-      "v": "35",
+      "u": "31",
+      "v": "33",
       "distance": 102,
       "walkable": true,
       "walk_time": 85.0,
