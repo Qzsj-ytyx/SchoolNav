@@ -11,12 +11,24 @@ find_package(Qt6 REQUIRED COMPONENTS Widgets Core Gui)
 
 add_executable(SchoolNav
     main.cpp
+    AppContext.cpp
+    TextMenu.cpp
+    MainWindow.Core.cpp
+    Panels.F1F2.cpp
+    Panels.G2.cpp
+    Panels.F4.cpp
+    Panels.G3.cpp
+    Panels.G4.cpp
     Graph.cpp
     DataLoader.cpp
     MapWindow.cpp
     Graph.h
     DataLoader.h
     MapWindow.h
+    AppContext.h
+    AppUi.h
+    TextMenu.h
+    MainWindow.h
 )
 
 target_link_libraries(SchoolNav PRIVATE Qt6::Widgets Qt6::Core Qt6::Gui)

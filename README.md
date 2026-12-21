@@ -45,6 +45,16 @@ D:/msys2/mingw64/bin/mingw32-make.exe -C build_cmake -j4
 
 CMake 构建会在编译后自动把 `data/` 与 `style.qss` 复制到 exe 同目录，可直接双击运行。
 
+### 自动化回归测试
+
+编译生成 `SchoolNav.exe` 后，运行：
+
+```bash
+python selftest.py
+```
+
+脚本通过 `--cli` 入口批量驱动文本菜单，自动断言 14 组用例（载入校验、地点查询、Dijkstra 导航、Floyd 查询、非法输入重提示等），全部通过输出 `14/14 通过` 并返回 0。无桌面环境下可设置 `QT_QPA_PLATFORM=offscreen`，并确保 PATH 包含 Qt6 的 bin 目录。
+
 ### F5 文本菜单模式（命令行）
 
 ```bash
@@ -111,15 +121,29 @@ GUI 模式下点击状态栏右下角「F5 文本菜单」按钮也可打开同�
 
 ## 5. 源码结构（提交清单）
 
+界面层已按职责拆分为多个编译单元，避免全部 UI 逻辑堆积在单一文件（便于维护与报告中的模块化说明）：
+
 | 文件 | 职责 |
 |---|---|
-| `main.cpp` | 主窗口与用户交互模块：6 个功能面板、信号槽、在线重算与结果展示 |
+| `main.cpp` | 程序入口：QApplication 初始化、样式加载、F5 命令行模式入口 |
+| `AppUi.h` | 界面公共依赖头：集中引入 Qt 与 STL 头文件 |
+| `AppContext.h / AppContext.cpp` | 全局共享状态（图实例、Floyd 缓存）与载入/解析/路径文本等公共函数 |
+| `TextMenu.h / TextMenu.cpp` | F5 文本菜单状态机、横幅与弹出对话框（GUI 与 CLI 共用） |
+| `MainWindow.h` | 主窗口类声明：Q_OBJECT、UI 成员与方法接口 |
+| `MainWindow.Core.cpp` | 主窗口构造、顶栏、卡片/清空按钮、事件过滤器等框架逻辑 |
+| `Panels.F1F2.cpp` | F1 载入校验、F2 地点查询面板 |
+| `Panels.G2.cpp` | G2 多策略导航面板（含备选路线 Top-3） |
+| `Panels.F4.cpp` | F4 Floyd 矩阵面板与高亮/刷新 |
+| `Panels.G3.cpp` | G3 游览规划面板与 TSP 算法（贪心/穷举） |
+| `Panels.G4.cpp` | G4 动态路况面板与在线重算 |
 | `Graph.h / Graph.cpp` | 图建模与路径计算模块：校验、名称检索、Dijkstra、Floyd、Yen's K 短路备选路线、动态路况状态 |
 | `DataLoader.h / DataLoader.cpp` | 数据读取模块：JSON 解析、秒级步行时间折算、调用 F1 校验 |
 | `MapWindow.h / MapWindow.cpp` | G1 地图视图模块：QPainter 自绘区域块/道路/高亮路径/图例与交互 |
+| `selftest.py` | CLI 自动化回归测试脚本（14 组用例，一键验证） |
 | `style.qss` | 浅色主题样式表 |
 | `data/campus.json` | 校园地图数据文件 |
 | `SchoolNav.pro` | qmake 工程文件（C++17，Qt6 Widgets） |
+| `CMakeLists.txt` | CMake 工程文件（已验证可用） |
 | `测试用例文档.md` | 测试用例（输入 / 预期输出 / 实际输出） |
 | `README.md` | 本说明 |
 
